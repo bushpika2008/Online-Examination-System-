@@ -123,7 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
-![Uploading image.png…]()
+<img width="1920" height="1080" alt="Screenshot 2026-12-01 142642" src="https://github.com/user-attachments/assets/1834c13a-de5a-4c4d-ac50-fbd686ab229b" />
 
 
 
